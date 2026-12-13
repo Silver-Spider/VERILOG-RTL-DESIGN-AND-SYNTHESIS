@@ -1,0 +1,15 @@
+INCA_libs/
+.simvision/
+waves.shm/
+build/
+*.key
+*.lock
+*.log
+*.vcd
+*.vvp
+*.fsdb
+*.zip
+*.pdf
+*.lib
+.env
+__pycache__/

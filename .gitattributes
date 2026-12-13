@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+projects/*/rtl/** -text
+projects/*/testbench/design_tb.v -text
+projects/*/constraints/** -text
+projects/*/results/** -text
